@@ -22,6 +22,7 @@ require "disclaimer/index.html"
 require "data/site.json"
 require "nav.js"
 require "home.js"
+require "404.html"
 
 for banned in "001/index.html" "deals/index.html" "data/episodes.json" "data/deals.json"; do
   if [[ -e "$root/$banned" ]]; then
@@ -89,6 +90,7 @@ pages=(
   "index.html"
   "about/index.html"
   "disclaimer/index.html"
+  "404.html"
 )
 for page in "${pages[@]}"; do
   if ! rg -q 'AD · affiliate' "$root/$page"; then
