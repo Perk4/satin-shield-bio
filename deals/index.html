@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Deals · August 20, 2026</title>
+  <link rel="stylesheet" href="../cards/sku-card.css">
+</head>
+<body class="satin" data-graft="agent-b-route">
+  <p class="disclosure">AD · affiliate</p>
+  <header class="bio-chrome">
+    <p class="brand">Satin Shield</p>
+    <p class="graft-slot"><a href="../001/">Episode 001</a></p>
+  </header>
+  <main>
+    <p class="kicker">Catalog</p>
+    <h1>Daily Deals</h1>
+    <p class="hero-date">Thursday, August 20, 2026</p>
+    <form class="search-stub" role="search" data-deal-search>
+      <label for="deal-q">Search deals</label>
+      <input id="deal-q" name="q" type="search" placeholder="Bread maker, bowls…">
+      <p class="search-note" data-search-note>3 of 3 deals</p>
+    </form>
+    <div class="sku-grid" data-sku-grid>
+      <article class="sku-card" data-asin="B0DNJMDTGV" data-title="OSIPOTO 2LB Bread Maker, 17-in-1 automatic stainless bread machine (non-stick, beginner-friendly)">
+        <img src="https://m.media-amazon.com/images/I/71DmieYJJbL._AC_UL600_.jpg" alt="OSIPOTO stainless steel bread maker with a loaf visible in the lid window" width="600" height="582">
+        <h2>OSIPOTO 2LB Bread Maker, 17-in-1 automatic stainless bread machine (non-stick, beginner-friendly)</h2>
+        <p class="sku-price">
+          <span class="sku-now">$97.99</span>
+          <s class="sku-was">$146.29</s>
+          <span class="sku-off">33% off</span>
+        </p>
+        <button type="button" class="sku-copy" data-code="BREAD10">Copy BREAD10</button>
+        <a class="sku-cta" href="https://www.amazon.com/dp/B0DNJMDTGV/" rel="nofollow noopener noreferrer" target="_blank">View on Amazon</a>
+      </article>
+      <article class="sku-card" data-asin="B0BRV4CMB9" data-title="Neretva 2.2LB 15-in-1 Bread Machine with Dual Heater and Auto Nut Dispenser">
+        <img src="https://m.media-amazon.com/images/I/511w7OKsbOL._AC_UL600_.jpg" alt="Neretva cream bread machine with brass handle and control knob" width="600" height="564">
+        <h2>Neretva 2.2LB 15-in-1 Bread Machine with Dual Heater and Auto Nut Dispenser</h2>
+        <p class="sku-rating">4.3</p>
+        <p class="sku-price">
+          <span class="sku-now">$159.99</span>
+        </p>
+        <button type="button" class="sku-copy" data-code="BREAD10">Copy BREAD10</button>
+        <a class="sku-cta" href="https://www.amazon.com/dp/B0BRV4CMB9/" rel="nofollow noopener noreferrer" target="_blank">View on Amazon</a>
+      </article>
+      <article class="sku-card" data-asin="B01F2XR2LE" data-title="OXO Good Grips Mixing Bowl Set - 3-Piece, Stainless Steel">
+        <img src="https://m.media-amazon.com/images/I/71lESwmfZKL._AC_UL600_.jpg" alt="OXO Good Grips nested 3-piece white and stainless mixing bowls" width="600" height="438">
+        <h2>OXO Good Grips Mixing Bowl Set - 3-Piece, Stainless Steel</h2>
+        <p class="sku-price">
+          <span class="sku-now">$59.95</span>
+        </p>
+        <button type="button" class="sku-copy" data-code="BREAD10">Copy BREAD10</button>
+        <a class="sku-cta" href="https://www.amazon.com/dp/B01F2XR2LE/" rel="nofollow noopener noreferrer" target="_blank">View on Amazon</a>
+      </article>
+    </div>
+  </main>
+  <script type="module">
+    import { bindSkuCards, bindDealSearch } from "../cards/sku-card.js";
+    bindSkuCards(document);
+    bindDealSearch(
+      document.querySelector("[data-deal-search]"),
+      document.querySelector("[data-sku-grid]")
+    );
+  </script>
+</body>
+</html>
