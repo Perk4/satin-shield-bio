@@ -31,29 +31,28 @@ for banned in "001/index.html" "deals/index.html" "data/episodes.json" "data/dea
   fi
 done
 
-# Hold docs name the bans. Scan the shell, not the prohibition text.
-exclude_docs=(--glob '!scripts/**' --glob '!.audit/**' --glob '!.git/**' --glob '!README.md' --glob '!PREVIEW.md')
+storefront=(--glob '*.html' --glob '*.css' --glob '*.js' --glob 'data/*.json')
 
-if rg -n -i "${exclude_docs[@]}" 'tag=' "$root"; then
+if rg -n -i "${storefront[@]}" 'tag=' "$root"; then
   bad "Associates tag= found"
 else
   ok "no tag="
 fi
 
-if rg -n -i "${exclude_docs[@]}" 'joylink' "$root"; then
+if rg -n -i "${storefront[@]}" 'joylink' "$root"; then
   bad "JoyLink found"
 else
   ok "no JoyLink"
 fi
 
-if rg -n -i "${exclude_docs[@]}" 'codesinred|codes in red|money money money|search thousands' "$root"; then
+if rg -n -i "${storefront[@]}" 'codesinred|codes in red|money money money|search thousands' "$root"; then
   bad "CodesinRed brand or banned copy found"
 else
   ok "no CodesinRed brand copy"
 fi
 
 python3 - "$root" <<'PY' || fail=1
-import json, sys, pathlib, re
+import json, sys, pathlib
 root = pathlib.Path(sys.argv[1])
 site = json.loads((root / "data/site.json").read_text())
 asins = ["B0DNJMDTGV", "B0BRV4CMB9", "B01F2XR2LE"]

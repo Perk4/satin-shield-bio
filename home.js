@@ -84,7 +84,5 @@
         renderRow(featured[2])
       );
     })
-    .catch(function () {
-      // Static #featured rows stay on screen if fetch or parse fails.
-    });
+    .catch(function () {});
 })();
