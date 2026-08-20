@@ -7,3 +7,4 @@ ts	phase	decision	why	evidence	result
 2026-08-20T13:03:15Z	polish	scan only html css js json; drop narrating comments; expand About copy	Comment Sicko plus deslop	scripts/check-shell.sh	kept
 2026-08-20T13:04:43Z	pivot	added 404.html because Pages served Home for /deals/ and /001/	those routes must stay empty until Agent B lands	404.html https://agent-a-shell.satin-shield-bio.pages.dev/deals/	fixed locally, redeploy next
 2026-08-20T13:05:42Z	verify	preview host Home About Disclaimer plus 404 for /deals/ and /001/; production 001 still BREAD stub	phone-width snaps of live preview; curl 404 and production	https://agent-a-shell.satin-shield-bio.pages.dev/	preview VERIFIED production untouched
+2026-08-20T13:06:38Z	pr	opened draft PR 2, body first content line is the preview Home URL	leave open do not merge	https://github.com/Perk4/satin-shield-bio/pull/2	open draft
