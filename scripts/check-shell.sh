@@ -21,6 +21,7 @@ require "about/index.html"
 require "disclaimer/index.html"
 require "data/site.json"
 require "nav.js"
+require "home.js"
 
 for banned in "001/index.html" "deals/index.html" "data/episodes.json" "data/deals.json"; do
   if [[ -e "$root/$banned" ]]; then
@@ -30,19 +31,22 @@ for banned in "001/index.html" "deals/index.html" "data/episodes.json" "data/dea
   fi
 done
 
-if rg -n -i --glob '!scripts/**' --glob '!.audit/**' --glob '!.git/**' 'tag=' "$root"; then
+# Hold docs name the bans. Scan the shell, not the prohibition text.
+exclude_docs=(--glob '!scripts/**' --glob '!.audit/**' --glob '!.git/**' --glob '!README.md' --glob '!PREVIEW.md')
+
+if rg -n -i "${exclude_docs[@]}" 'tag=' "$root"; then
   bad "Associates tag= found"
 else
   ok "no tag="
 fi
 
-if rg -n -i --glob '!scripts/**' --glob '!.audit/**' --glob '!.git/**' 'joylink' "$root"; then
+if rg -n -i "${exclude_docs[@]}" 'joylink' "$root"; then
   bad "JoyLink found"
 else
   ok "no JoyLink"
 fi
 
-if rg -n -i --glob '!scripts/**' --glob '!.audit/**' --glob '!.git/**' 'codesinred|codes in red|money money money|search thousands' "$root"; then
+if rg -n -i "${exclude_docs[@]}" 'codesinred|codes in red|money money money|search thousands' "$root"; then
   bad "CodesinRed brand or banned copy found"
 else
   ok "no CodesinRed brand copy"
