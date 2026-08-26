@@ -1,0 +1,34 @@
+{
+  "name": "Satin Shield",
+  "promise": "Kitchen deals you can tap. We don't sell or ship.",
+  "instagram": "@satinshield",
+  "instagramUrl": "https://instagram.com/satinshield",
+  "disclosure": "AD · affiliate",
+  "disclosureLine": "We may earn from qualifying Amazon purchases. We don't sell, ship, or take payment.",
+  "featured": [
+    {
+      "asin": "B0DNJMDTGV",
+      "title": "OSIPOTO 2LB Bread Maker, 17-in-1",
+      "href": "https://www.amazon.com/dp/B0DNJMDTGV/",
+      "thumb": "https://m.media-amazon.com/images/I/71DmieYJJbL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "price": "$88.19",
+      "percentOff": null
+    },
+    {
+      "asin": "B0BRV4CMB9",
+      "title": "Neretva 2.2LB 15-in-1 Bread Machine",
+      "href": "https://www.amazon.com/dp/B0BRV4CMB9/",
+      "thumb": "https://m.media-amazon.com/images/I/511w7OKsbOL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "price": "$139.99",
+      "percentOff": null
+    },
+    {
+      "asin": "B01F2XR2LE",
+      "title": "OXO Good Grips Mixing Bowl Set",
+      "href": "https://www.amazon.com/dp/B01F2XR2LE/",
+      "thumb": "https://m.media-amazon.com/images/I/71lESwmfZKL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "price": "$63.99",
+      "percentOff": null
+    }
+  ]
+}

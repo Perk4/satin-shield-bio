@@ -1,0 +1,11 @@
+ts	phase	decision	why	evidence	result
+2026-08-20T12:51:28Z	frame	phone-width preview of Home About Disclaimer with satin+brass, 3 honest featured rows, working nav, AD on every route, preview host only	overnight visual storefront; done is a real phone-width preview not a file list	README.md	predicate set
+2026-08-20T12:51:28Z	design	architect skipped; site.json is the domain model; Agent B owns 001 deals SKU cards	user already locked IA visual and ASINs; no one-way-door fork	user brief	architect skipped
+2026-08-20T12:51:28Z	how	repo is README-only; live satin-shield-bio.pages.dev is the BREAD stub we must not replace on production	how over an empty repo; production stub is the blast radius	https://satin-shield-bio.pages.dev/001/	explained
+2026-08-20T12:52:49Z	scaffold	seeded site.json with 3 kitchen ASINs, raw dp hrefs, honest Amazon titles thumbs and current prices, no percentOff	honest rows not fake deals; B can overwrite price fields	data/site.json	seeded
+2026-08-20T13:01:13Z	verify	phone-width 390 snaps of Home About Disclaimer plus dump-dom after JS hydrate	prove the real pages not the file list	.audit/snaps/home.png .audit/snaps/about.png .audit/snaps/disclaimer.png	local VERIFIED 3 rows AD nav current
+2026-08-20T13:03:15Z	polish	scan only html css js json; drop narrating comments; expand About copy	Comment Sicko plus deslop	scripts/check-shell.sh	kept
+2026-08-20T13:04:43Z	pivot	added 404.html because Pages served Home for /deals/ and /001/	those routes must stay empty until Agent B lands	404.html https://agent-a-shell.satin-shield-bio.pages.dev/deals/	fixed locally, redeploy next
+2026-08-20T13:05:42Z	verify	preview host Home About Disclaimer plus 404 for /deals/ and /001/; production 001 still BREAD stub	phone-width snaps of live preview; curl 404 and production	https://agent-a-shell.satin-shield-bio.pages.dev/	preview VERIFIED production untouched
+2026-08-20T13:06:38Z	pr	opened draft PR 2, body first content line is the preview Home URL	leave open do not merge	https://github.com/Perk4/satin-shield-bio/pull/2	open draft
+2026-08-20T13:12:56Z	review	second-opinion flags: live preview snaps were not committed and predate About polish; check-shell is static only	cross-model review of the trail	https://github.com/Perk4/satin-shield-bio/pull/2	flags noted, predicate still met on live host

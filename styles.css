@@ -1,0 +1,228 @@
+:root {
+  --ground: #101012;
+  --sheen: rgba(255, 247, 230, 0.07);
+  --brass: #c6a15a;
+  --brass-ink: #3a2d12;
+  --paper: #f4efe4;
+  --ink: #161513;
+  --mute: #cfc6b4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  color: #f3eee4;
+  background-color: var(--ground);
+  background-image:
+    linear-gradient(160deg, var(--sheen) 0%, transparent 42%, rgba(0, 0, 0, 0.45) 100%),
+    linear-gradient(180deg, #1a1a1d 0%, #0c0c0e 100%);
+  background-attachment: fixed;
+}
+
+.wrap {
+  width: min(440px, 100%);
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.ad {
+  margin: 0 0 14px;
+  color: var(--brass);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ad-line {
+  margin: 0 0 20px;
+  color: var(--mute);
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+
+.mark {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 46px;
+  background: linear-gradient(160deg, #e6c98a 0%, #c6a15a 42%, #7a5c2e 100%);
+  clip-path: polygon(50% 0, 100% 16%, 90% 76%, 50% 100%, 10% 76%, 0 16%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+h1,
+.name {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.name {
+  font-size: 1.6rem;
+}
+
+.brand-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.promise {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.ig a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  color: var(--brass);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ig a:hover,
+.ig a:focus-visible {
+  text-decoration: underline;
+}
+
+#featured {
+  display: grid;
+  gap: 12px;
+  margin: 8px 0 16px;
+}
+
+.deal {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 12px;
+  align-items: center;
+  min-height: 96px;
+  padding: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 14px;
+  text-decoration: none;
+}
+
+.deal img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.deal-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.deal-title,
+.deal-price,
+.deal-off {
+  margin: 0;
+}
+
+.deal-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.deal-price {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.deal-off {
+  justify-self: start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--brass);
+  color: var(--brass-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.deal-go {
+  margin-top: 4px;
+  color: #6a5424;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.jump {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  margin: 8px 0 24px;
+  border: 2px solid var(--brass);
+  border-radius: 12px;
+  color: var(--brass);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#site-nav nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+#site-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 8px;
+  border: 1px solid rgba(198, 161, 90, 0.45);
+  border-radius: 12px;
+  color: #f3eee4;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#site-nav a[aria-current="page"] {
+  border-color: var(--brass);
+  color: var(--brass);
+}
+
+.prose h1 {
+  margin: 0 0 16px;
+}
+
+.prose p {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  line-height: 1.45;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
