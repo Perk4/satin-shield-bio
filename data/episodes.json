@@ -1,0 +1,59 @@
+{
+  "id": "001",
+  "keyword": "BREAD",
+  "prompt": "Comment BREAD and I'll send you the link",
+  "code": {
+    "value": "BREAD10",
+    "mock": true
+  },
+  "disclosure": "AD · affiliate",
+  "skus": [
+    {
+      "asin": "B0DNJMDTGV",
+      "title": "OSIPOTO 2LB Bread Maker, 17-in-1 automatic stainless bread machine (non-stick, beginner-friendly)",
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71DmieYJJbL._AC_UL600_.jpg",
+        "alt": "OSIPOTO stainless steel bread maker with a loaf visible in the lid window"
+      },
+      "price": {
+        "now": 97.99,
+        "was": 146.29
+      },
+      "code": {
+        "value": "BREAD10",
+        "mock": true
+      }
+    },
+    {
+      "asin": "B0BRV4CMB9",
+      "title": "Neretva 2.2LB 15-in-1 Bread Machine with Dual Heater and Auto Nut Dispenser",
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/511w7OKsbOL._AC_UL600_.jpg",
+        "alt": "Neretva cream bread machine with brass handle and control knob"
+      },
+      "price": {
+        "now": 159.99
+      },
+      "rating": 4.3,
+      "code": {
+        "value": "BREAD10",
+        "mock": true
+      }
+    },
+    {
+      "asin": "B01F2XR2LE",
+      "title": "OXO Good Grips Mixing Bowl Set - 3-Piece, Stainless Steel",
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71lESwmfZKL._AC_UL600_.jpg",
+        "alt": "OXO Good Grips nested 3-piece white and stainless mixing bowls"
+      },
+      "price": {
+        "now": 59.95
+      },
+      "code": {
+        "value": "BREAD10",
+        "mock": true
+      }
+    }
+  ]
+}
